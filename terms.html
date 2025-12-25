@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms & Conditions - CV SALAM JAVA</title>
+    <meta name="facebook-domain-verification" content="042mq3tsnmqmj1ai5dngg79rinf1h5" />
+    <meta name="description" content="Terms & Conditions CV SALAM JAVA - Creative Advertising Agency">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #FF6B35;
+            --secondary: #00D9C0;
+            --accent: #FFD23F;
+            --dark: #1A1A2E;
+            --light: #F8F9FA;
+            --gradient-1: linear-gradient(135deg, #FF6B35, #FFD23F);
+            --gradient-2: linear-gradient(135deg, #FF6EC7, #C25E00);
+            --gradient-3: linear-gradient(135deg, #00D9C0, #7B68EE);
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            color: #333;
+            line-height: 1.8;
+        }
+
+        /* Navigation */
+        .navbar {
+            background: rgba(26, 26, 46, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: white;
+            text-decoration: none;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        /* Terms Page Content */
+        .terms-page {
+            min-height: 100vh;
+            padding: 150px 2rem 100px;
+        }
+
+        .terms-content {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 4rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .terms-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            background: var(--gradient-2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .last-updated {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid var(--gradient-1);
+        }
+
+        .terms-content h2 {
+            font-size: 1.8rem;
+            margin: 2.5rem 0 1rem;
+            color: var(--dark);
+            font-weight: 700;
+        }
+
+        .terms-content h3 {
+            font-size: 1.4rem;
+            margin: 1.5rem 0 0.8rem;
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .terms-content p {
+            color: #555;
+            margin-bottom: 1rem;
+            font-size: 1.05rem;
+        }
+
+        .terms-content ul {
+            color: #555;
+            margin-bottom: 1.5rem;
+            padding-left: 2rem;
+        }
+
+        .terms-content li {
+            margin-bottom: 0.8rem;
+            font-size: 1.05rem;
+        }
+
+        .terms-content li::marker {
+            color: var(--primary);
+        }
+
+        .terms-content ol {
+            color: #555;
+            margin-bottom: 1.5rem;
+            padding-left: 2rem;
+        }
+
+        .terms-content ol li {
+            margin-bottom: 1rem;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(255, 107, 53, 0.1), rgba(255, 110, 199, 0.1));
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 4px solid var(--primary);
+            margin: 1.5rem 0;
+        }
+
+        .warning-box {
+            background: linear-gradient(135deg, rgba(255, 107, 53, 0.1), rgba(255, 210, 63, 0.1));
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 4px solid var(--accent);
+            margin: 1.5rem 0;
+        }
+
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            padding: 1rem 2rem;
+            background: var(--gradient-1);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px rgba(255, 107, 53, 0.3);
+        }
+
+        .back-button:hover {
+            transform: translateX(-5px);
+            box-shadow: 0 10px 30px rgba(255, 107, 53, 0.4);
+        }
+
+        /* Footer */
+        footer {
+            background: #0a0a0a;
+            color: white;
+            padding: 2rem 2rem 1rem;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .footer-bottom p {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.9rem;
+        }
+
+        .company-name {
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 700;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .terms-content {
+                padding: 2rem;
+            }
+
+            .terms-content h1 {
+                font-size: 2rem;
+            }
+
+            .terms-content h2 {
+                font-size: 1.5rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">CV SALAM JAVA</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="privacy.html">Privacy Policy</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Terms & Conditions Page -->
+    <div class="terms-page">
+        <div style="max-width: 900px; margin: 0 auto; padding: 0 2rem;">
+            <a href="index.html" class="back-button">← Kembali ke Beranda</a>
+        </div>
+
+        <div class="terms-content">
+            <h1>Terms & Conditions</h1>
+            <p class="last-updated">Terakhir diperbarui: Januari 2024</p>
+
+            <h2>Pendahuluan</h2>
+            <p>
+                Selamat datang di website <span class="company-name">CV SALAM JAVA</span>. Dengan mengakses dan menggunakan website dan layanan kami, Anda menyetujui untuk mematuhi dan terikat oleh Terms & Conditions ini.
+            </p>
+            <p>
+                Harap baca Terms & Conditions ini dengan seksama sebelum menggunakan layanan kami. Jika Anda tidak setuju dengan bagian manapun dari terms ini, Anda tidak boleh menggunakan website atau layanan kami.
+            </p>
+
+            <div class="highlight-box">
+                <strong>Informasi Penting:</strong> Terms & Conditions ini mencakup penggunaan website, layanan periklanan dan kreatif, hak dan kewajiban kedua belah pihak, serta penyelesaian sengketa.
+            </div>
+
+            <h2>1. Definisi</h2>
+            <p>Dalam Terms & Conditions ini:</p>
+            <ul>
+                <li><strong>"Kami"</strong> atau <strong>"CV SALAM JAVA"</strong> mengacu pada CV SALAM JAVA, perusahaan periklanan dan kreatif yang terdaftar dengan NIB 9120105612915</li>
+                <li><strong>"Anda"</strong> atau <strong>"Klien"</strong> mengacu pada pengguna website atau klien yang menggunakan layanan kami</li>
+                <li><strong>"Layanan"</strong> mengacu pada semua layanan periklanan, desain kreatif, event organizer, dan layanan lain yang kami sediakan</li>
+                <li><strong>"Website"</strong> mengacu pada website resmi CV SALAM JAVA dan semua kontennya</li>
+                <li><strong>"Konten"</strong> mengacu pada semua teks, gambar, video, desain, dan materi lain yang tersedia di website</li>
+            </ul>
+
+            <h2>2. Penggunaan Website</h2>
+
+            <h3>2.1. Usia dan Kelayakan</h3>
+            <p>Untuk menggunakan website dan layanan kami, Anda harus:</p>
+            <ul>
+                <li>Berusia minimal 18 tahun atau memiliki persetujuan orang tua/wali jika di bawah 18 tahun</li>
+                <li>Memaka kapasitas hukum penuh untuk mengikatkan diri dalam kontrak</li>
+                <li>Tidak pernah dilarang menggunakan layanan kami sebelumnya</li>
+            </ul>
+
+            <h3>2.2. Perizinan</h3>
+            <p>Kami memberikan izin terbatas, non-eksklusif, dan tidak dapat dialihkan untuk:</p>
+            <ul>
+                <li>Mengakses dan menggunakan website untuk tujuan pribadi atau komersial yang sah</li>
+                <li>Mengunduh konten untuk penggunaan pribadi</li>
+            </ul>
+            <p>Izin ini dapat dihentikan kapan saja tanpa pemberitahuan sebelumnya.</p>
+
+            <h3>2.3. Penggunaan yang Dilarang</h3>
+            <p>Anda setuju untuk tidak:</p>
+            <ul>
+                <li>Menggunakan website untuk tujuan ilegal atau tidak sah</li>
+                <li>Mencoba mengganggu, merusak, atau melemahkan keamanan website</li>
+                <li>Mengakses atau mencoba mengakses bagian website yang tidak Anda beri akses</li>
+                <li>Menggunakan robot, spider, atau alat otomatis untuk mengakses website</li>
+                <li>Menyalin, memodifikasi, atau mendistribusikan konten tanpa izin tertulis</li>
+                <li>Menggunakan konten untuk tujuan komersial tanpa persetujuan tertulis</li>
+                <li>Mengunggah virus, malware, atau kode berbahaya lainnya</li>
+                <li>Mengumpulkan informasi pribadi pengguna lain tanpa izin</li>
+            </ul>
+
+            <div class="warning-box">
+                <strong>Peringatan:</strong> Pelanggaran terhadap penggunaan yang dilarang dapat mengakibatkan penghentian akses, tuntutan hukum, dan kerugian lainnya.
+            </div>
+
+            <h2>3. Layanan Kami</h2>
+
+            <h3>3.1. Deskripsi Layanan</h3>
+            <p><span class="company-name">CV SALAM JAVA</span> menyediakan berbagai layanan kreatif dan periklanan termasuk namun tidak terbatas pada:</p>
+            <ul>
+                <li>Periklanan Digital dan Tradisional</li>
+                <li>Desain Grafis dan Branding</li>
+                <li>Pengembangan Strategi Brand</li>
+                <li>Event Organizer dan Manajemen Event</li>
+                <li>Marketing Media Sosial</li>
+                <li>Produksi Video dan Konten Multimedia</li>
+                <li>Konsultasi Pemasaran</li>
+            </ul>
+
+            <h3>3.2. Pemesanan Layanan</h3>
+            <p>Untuk memesan layanan kami:</p>
+            <ol>
+                <li>Hubungi kami melalui formulir kontak, email, atau telepon</li>
+                <li>Jelaskan kebutuhan dan tujuan Anda secara rinci</li>
+                <li>Kami akan memberikan proposal atau penawaran harga</li>
+                <li>Setelah disetujui, kontrak akan dibuat dan ditandatangani</li>
+                <li>Pembayaran deposit diperlukan untuk memulai proyek</li>
+            </ol>
+
+            <h3>3.3. Konfirmasi dan Pembayaran</h3>
+            <ul>
+                <li>Deposit minimal 50% dari total nilai proyek diperlukan sebelum memulai pekerjaan</li>
+                <li>Pelunasan harus diselesaikan sebelum penyerahan akhir</li>
+                <li>Pembayaran dapat dilakukan melalui transfer bank atau metode yang disetujui</li>
+                <li>Proyek tidak akan dimulai sebelum pembayaran deposit diterima</li>
+            </ul>
+
+            <h2>4. Hak Kekayaan Intelektual</h2>
+
+            <h3>4.1. Hak Kami</h3>
+            <p>Seluruh konten dan materi di website ini adalah milik <span class="company-name">CV SALAM JAVA</span> atau pihak ketiga yang berwenang dan dilindungi oleh hukum hak cipta, merek dagang, dan hukum kekayaan intelektual lainnya.</p>
+
+            <h3>4.2. Hak Klien</h3>
+            <ul>
+                <li><strong>Setelah Pelunasan:</strong> Klien memiliki hak penuh atas materi kreatif yang dibuat khusus untuknya</li>
+                <li><strong>Penggunaan:</strong> Klien dapat menggunakan materi untuk keperluan bisnis dan komersial</li>
+                <li><strong>Modifikasi:</strong> Klien dapat memodifikasi materi sesuai kebutuhan</li>
+                <li><strong>Eksklusifitas:</strong> Kami tidak akan menggunakan materi klien untuk klien lain tanpa persetujuan</li>
+            </ul>
+
+            <h3>4.3. Pengecualian</h3>
+            <p>Kami berhak untuk:</p>
+            <ul>
+                <li>Menggunakan proyek selesai untuk portofolio kami</li>
+                <li>Menampilkan karya di media sosial dan website kami</li>
+                <li>Menggunakan klien sebagai referensi dengan izin</li>
+            </ul>
+
+            <h2>5. Kebijakan Pembatalan dan Pengembalian Dana</h2>
+
+            <h3>5.1. Pembatalan oleh Klien</h3>
+            <ul>
+                <li><strong>Sebelum Pengerjaan:</strong> Pengembalian 80% dari deposit</li>
+                <li><strong>Saat Pengerjaan Berlangsung:</strong> Pengembalian proporsional berdasarkan progres pekerjaan</li>
+                <li><strong>Setelah Proyek Selesai:</strong> Tidak ada pengembalian dana</li>
+            </ul>
+
+            <h3>5.2. Pembatalan oleh Kami</h3>
+            <p>Kami berhak membatalkan proyek jika:</p>
+            <ul>
+                <li>Klien melanggar terms & conditions ini</li>
+                <li>Klien tidak memenuhi kewajiban pembayaran</li>
+                <li>Adanya ketidaksesuaian nilai atau prinsip bisnis kami</li>
+                <li>Kondisi force majeure yang tidak dapat dihindari</li>
+            </ul>
+            <p>Dalam kasus pembatalan oleh kami, deposit akan dikembalikan penuh atau sesuai perjanjian.</p>
+
+            <h2>6. Revisi dan Perubahan</h2>
+
+            <h3>6.1. Kebijakan Revisi</h3>
+            <ul>
+                <li><strong>Jumlah Revisi:</strong> Biasanya maksimal 3 kali revisi mayor</li>
+                <li><strong>Jangka Waktu:</strong> Permintaan revisi harus diajukan dalam 7 hari setelah pengiriman</li>
+                <li><strong>Revisi Minor:</strong> Perubahan kecil seperti typo, warna, atau penyesuaian kecil</li>
+                <li><strong>Revisi Mayor:</strong> Perubahan signifikan yang membutuhkan pekerjaan ulang</li>
+            </ul>
+
+            <h3>6.2. Biaya Tambahan</h3>
+            <ul>
+                <li>Revisi tambahan di luar ketentuan akan dikenakan biaya</li>
+                <li>Biaya ditentukan berdasarkan kompleksitas dan waktu yang dibutuhkan</li>
+                <li>Perubahan scope proyek akan memerlukan kontrak baru</li>
+            </ul>
+
+            <h2>7. Penyelesaian Sengketa</h2>
+
+            <h3>7.1. Negosiasi Awal</h3>
+            <p>Jika timbul sengketa, kedua belah pihak sepakat untuk terlebih dahulu mencoba menyelesaikannya melalui:</p>
+            <ul>
+                <li>Diskusi langsung antara perwakilan kedua belah pihak</li>
+                <li>Mediasi oleh pihak ketiga yang netral</li>
+                <li>Pencarian solusi win-win untuk kedua belah pihak</li>
+            </ul>
+
+            <h3>7.2. Yurisdiksi Hukum</h3>
+            <p>Jika sengketa tidak dapat diselesaikan secara damai, maka:</p>
+            <ul>
+                <li>Sengketa akan diselesaikan di pengadilan Indonesia</li>
+                <li>Hukum Republik Indonesia yang berlaku</li>
+                <li>Tempat kedudusan pengadilan di Bojonegoro, Jawa Timur</li>
+            </ul>
+
+            <h2>8. Batasan Tanggung Jawab</h2>
+            <h3>8.1. Batasan Kami</h3>
+            <p>Kami tidak bertanggung jawab atas:</p>
+            <ul>
+                <li>Kerugian tidak langsung atau insidental</li>
+                <li>Kehilangan data, pendapatan, atau keuntungan</li>
+                <li>Keterlambatan atau kegagalan akibat force majeure</li>
+                <li>Konten atau materi yang diberikan oleh klien</li>
+                <li>Penggunaan produk atau layanan oleh pihak ketiga</li>
+            </ul>
+
+            <h3>8.2. Tanggung Jawab Maksimal</h3>
+            <p>Tanggung jawab maksimal kami dibatasi pada jumlah yang dibayarkan oleh klien untuk layanan yang bersangkutan.</p>
+
+            <h2>9. Privasi dan Data Pribadi</h2>
+            <p>
+                Penggunaan informasi pribadi Anda diatur oleh Privacy Policy kami. Dengan menggunakan website kami, Anda menyetujui pengumpulan dan penggunaan informasi sesuai dengan Privacy Policy tersebut.
+            </p>
+            <p>
+                Silakan baca <a href="privacy.html" style="color: var(--primary);">Privacy Policy</a> kami untuk informasi lebih lanjut.
+            </p>
+
+            <h2>10. Perubahan Terms & Conditions</h2>
+            <p>
+                Kami berhak untuk mengubah Terms & Conditions ini kapan saja. Perubahan akan diinformasikan melalui:
+            </p>
+            <ul>
+                <li>Pemberitahuan di website</li>
+                <li>Email ke pengguna terdaftar</li>
+                <li>Pembaruan tanggal "Terakhir Diperbarui"</li>
+            </ul>
+            <p>
+                Penggunaan website Anda setelah perubahan berarti Anda menyetujui terms yang baru.
+            </p>
+
+            <h2>11. Kontak Kami</h2>
+            <p>
+                Jika Anda memiliki pertanyaan atau membutuhkan klarifikasi terkait Terms & Conditions ini, silakan hubungi kami:
+            </p>
+            <ul>
+                <li><strong>Email:</strong> cvsalamjava@gmail.com</li>
+                <li><strong>Telepon:</strong> 082382466325</li>
+                <li><strong>Alamat:</strong> Jl. Pemuda Gg. Balong No.31, Kel. Ngrowo, Kec. Bojonegoro, Kab. Bojonegoro, Jawa Timur</li>
+                <li><strong>NIB:</strong> 9120105612915</li>
+            </ul>
+
+            <div class="highlight-box">
+                <strong>Terima kasih telah memilih CV SALAM JAVA sebagai mitra kreatif Anda!</strong><br>
+                Kami berkomitmen untuk memberikan layanan terbaik dan membangun hubungan jangka panjang yang saling menguntungkan.
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 <span class="company-name">CV SALAM JAVA</span>. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

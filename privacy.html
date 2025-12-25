@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - CV SALAM JAVA</title>
+    <meta name="facebook-domain-verification" content="042mq3tsnmqmj1ai5dngg79rinf1h5" />
+    <meta name="description" content="Privacy Policy CV SALAM JAVA - Creative Advertising Agency">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #FF6B35;
+            --secondary: #00D9C0;
+            --accent: #FFD23F;
+            --dark: #1A1A2E;
+            --light: #F8F9FA;
+            --gradient-1: linear-gradient(135deg, #FF6B35, #FFD23F);
+            --gradient-2: linear-gradient(135deg, #00D9C0, #7B68EE);
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            color: #333;
+            line-height: 1.8;
+        }
+
+        /* Navigation */
+        .navbar {
+            background: rgba(26, 26, 46, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: white;
+            text-decoration: none;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        /* Privacy Page Content */
+        .privacy-page {
+            min-height: 100vh;
+            padding: 150px 2rem 100px;
+        }
+
+        .privacy-content {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 4rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .privacy-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            background: var(--gradient-2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .last-updated {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid var(--gradient-1);
+        }
+
+        .privacy-content h2 {
+            font-size: 1.8rem;
+            margin: 2.5rem 0 1rem;
+            color: var(--dark);
+            font-weight: 700;
+        }
+
+        .privacy-content h3 {
+            font-size: 1.4rem;
+            margin: 1.5rem 0 0.8rem;
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .privacy-content p {
+            color: #555;
+            margin-bottom: 1rem;
+            font-size: 1.05rem;
+        }
+
+        .privacy-content ul {
+            color: #555;
+            margin-bottom: 1.5rem;
+            padding-left: 2rem;
+        }
+
+        .privacy-content li {
+            margin-bottom: 0.8rem;
+            font-size: 1.05rem;
+        }
+
+        .privacy-content li::marker {
+            color: var(--primary);
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(255, 107, 53, 0.1), rgba(0, 217, 192, 0.1));
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 4px solid var(--primary);
+            margin: 1.5rem 0;
+        }
+
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            padding: 1rem 2rem;
+            background: var(--gradient-1);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px rgba(255, 107, 53, 0.3);
+        }
+
+        .back-button:hover {
+            transform: translateX(-5px);
+            box-shadow: 0 10px 30px rgba(255, 107, 53, 0.4);
+        }
+
+        /* Footer */
+        footer {
+            background: #0a0a0a;
+            color: white;
+            padding: 2rem 2rem 1rem;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .footer-bottom p {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.9rem;
+        }
+
+        .company-name {
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 700;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .privacy-content {
+                padding: 2rem;
+            }
+
+            .privacy-content h1 {
+                font-size: 2rem;
+            }
+
+            .privacy-content h2 {
+                font-size: 1.5rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">CV SALAM JAVA</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="terms.html">Terms & Conditions</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Privacy Policy Page -->
+    <div class="privacy-page">
+        <div style="max-width: 900px; margin: 0 auto; padding: 0 2rem;">
+            <a href="index.html" class="back-button">← Kembali ke Beranda</a>
+        </div>
+
+        <div class="privacy-content">
+            <h1>Privacy Policy</h1>
+            <p class="last-updated">Terakhir diperbarui: Januari 2024</p>
+
+            <h2>Pendahuluan</h2>
+            <p>
+                Selamat datang di <span class="company-name">CV SALAM JAVA</span>. Kami sangat menghargai privasi Anda dan berkomitmen untuk melindungi informasi pribadi yang Anda bagikan kepada kami. Kebijakan Privasi ini menjelaskan bagaimana kami mengumpulkan, menggunakan, dan melindungi informasi Anda saat menggunakan layanan kami.
+            </p>
+
+            <div class="highlight-box">
+                <strong>Penting:</strong> Dengan menggunakan layanan dan website kami, Anda menyetujui pengumpulan dan penggunaan informasi sesuai dengan kebijakan ini.
+            </div>
+
+            <h2>1. Informasi yang Kami Kumpulkan</h2>
+
+            <h3>1.1. Informasi Pribadi</h3>
+            <p>Kami dapat mengumpulkan informasi pribadi berikut:</p>
+            <ul>
+                <li>Nama lengkap</li>
+                <li>Alamat email</li>
+                <li>Nomor telepon</li>
+                <li>Alamat perusahaan atau rumah</li>
+                <li>Informasi pekerjaan dan jabatan</li>
+                <li>Informasi lain yang Anda berikan secara sukarela</li>
+            </ul>
+
+            <h3>1.2. Informasi Non-Pribadi</h3>
+            <p>Kami juga dapat mengumpulkan informasi non-pribadi seperti:</p>
+            <ul>
+                <li>Alamat IP</li>
+                <li>Jenis browser dan sistem operasi</li>
+                <li>Halaman yang dikunjungi di website kami</li>
+                <li>Waktu dan durasi kunjungan</li>
+                <li>Device yang digunakan untuk mengakses website</li>
+            </ul>
+
+            <h2>2. Cara Kami Mengumpulkan Informasi</h2>
+            <p>Kami mengumpulkan informasi melalui berbagai cara:</p>
+            <ul>
+                <li><strong>Formulir Kontak:</strong> Saat Anda mengisi formulir kontak di website kami</li>
+                <li><strong>Email:</strong> Saat Anda mengirim email kepada kami</li>
+                <li><strong>Cookies:</strong> Untuk meningkatkan pengalaman pengguna</li>
+                <li><strong>Analytics:</strong> Untuk memahami penggunaan website</li>
+                <li><strong>Konsultasi Langsung:</strong> Saat Anda berkonsultasi dengan tim kami</li>
+            </ul>
+
+            <h2>3. Penggunaan Informasi</h2>
+            <p>Kami menggunakan informasi yang dikumpulkan untuk:</p>
+            <ul>
+                <li><strong>Merespons Permintaan:</strong> Menjawab pertanyaan dan permintaan Anda</li>
+                <li><strong>Penyediaan Layanan:</strong> Memberikan layanan periklanan dan kreatif yang Anda butuhkan</li>
+                <li><strong>Komunikasi:</strong> Mengirim informasi tentang layanan dan promosi kami</li>
+                <li><strong>Analisis dan Peningkatan:</strong> Menganalisis data untuk meningkatkan kualitas layanan</li>
+                <li><strong>Keamanan:</strong> Mencegah aktivitas ilegal dan melindungi website kami</li>
+                <li><strong>Kepatuhan:</strong> Mematuhi kewajiban hukum yang berlaku</li>
+            </ul>
+
+            <h2>4. Berbagi Informasi</h2>
+
+            <h3>4.1. Kapan Kami Berbagi Informasi</h3>
+            <p>Kami tidak menjual informasi pribadi Anda kepada pihak ketiga. Kami hanya akan berbagi informasi dalam situasi berikut:</p>
+            <ul>
+                <li><strong>Dengan Persetujuan Anda:</strong> Saat Anda memberikan persetujuan eksplisit</li>
+                <li><strong>Untuk Layanan:</strong> Dengan mitra yang membantu menyediakan layanan kami</li>
+                <li><strong>Kewajiban Hukum:</strong> Saat diwajibkan oleh hukum atau perintah pengadilan</li>
+                <li><strong>Perlindungan Hak:</strong> Untuk melindungi hak, properti, atau keamanan kami atau pihak lain</li>
+            </ul>
+
+            <h3>4.2. Pihak Ketiga Tepercaya</h3>
+            <p>Kami dapat berbagi informasi dengan:</p>
+            <ul>
+                <li>Mitra layanan teknologi dan hosting</li>
+                <li>Penyedia layanan email dan komunikasi</li>
+                <li>Platform analisis website</li>
+                <li>Penyedia layanan pembayaran (jika ada)</li>
+            </ul>
+
+            <h2>5. Cookies dan Teknologi Pelacakan</h2>
+
+            <h3>5.1. Apa itu Cookies?</h3>
+            <p>Cookies adalah file teks kecil yang disimpan di perangkat Anda saat mengunjungi website. Cookies membantu kami mengingat preferensi Anda dan meningkatkan pengalaman pengguna.</p>
+
+            <h3>5.2. Jenis Cookies yang Kami Gunakan</h3>
+            <ul>
+                <li><strong>Cookies Esensial:</strong> Diperlukan untuk fungsi dasar website</li>
+                <li><strong>Cookies Performa:</strong> Mengumpulkan data tentang penggunaan website</li>
+                <li><strong>Cookies Fungsional:</strong> Mengingat preferensi Anda</li>
+                <li><strong>Cookies Targeting:</strong> Menampilkan iklan yang relevan</li>
+            </ul>
+
+            <div class="highlight-box">
+                <strong>Pengaturan Cookies:</strong> Anda dapat mengatur browser untuk menolak cookies atau memberi notifikasi saat cookies dikirim. Namun, beberapa fitur website mungkin tidak berfungsi dengan baik tanpa cookies.
+            </div>
+
+            <h2>6. Keamanan Data</h2>
+            <p>Kami mengambil langkah-langkah keamanan yang wajar untuk melindungi informasi Anda:</p>
+            <ul>
+                <li>Enkripsi data saat transmisi dan penyimpanan</li>
+                <li>Akses terbatas hanya untuk staf yang berwenang</li>
+                <li>Sistem keamanan yang diperbarui secara berkala</li>
+                <li>Backup data terjadwal</li>
+                <li>Pengujian keamanan rutin</li>
+            </ul>
+            <p>
+                Namun, harap diingat bahwa tidak ada metode transmisi atau penyimpanan yang 100% aman. Kami berusaha untuk menggunakan metode yang paling aman namun tidak dapat menjamin keamanan absolut.
+            </p>
+
+            <h2>7. Hak Anda</h2>
+            <p>Sebagai pengguna, Anda memiliki hak-hak berikut:</p>
+            <ul>
+                <li><strong>Akses:</strong> Meminta akses ke informasi pribadi yang kami miliki</li>
+                <li><strong>Koreksi:</strong> Meminta perbaikan informasi yang tidak akurat</li>
+                <li><strong>Penghapusan:</strong> Meminta penghapusan informasi pribadi Anda</li>
+                <li><strong>Pembatasan:</strong> Meminta pembatasan penggunaan informasi Anda</li>
+                <li><strong>Penolakan:</strong> Menolak penggunaan informasi untuk tujuan tertentu</li>
+                <li><strong>Portabilitas:</strong> Meminta transfer data ke pihak lain</li>
+            </ul>
+            <p>
+                Untuk menggunakan hak-hak ini, silakan hubungi kami melalui <strong>cvsalamjava@gmail.com</strong>
+            </p>
+
+            <h2>8. Retensi Data</h2>
+            <p>
+                Kami menyimpan informasi pribadi Anda selama diperlukan untuk tujuan penggunaan informasi tersebut atau sebagaimana diwajibkan oleh hukum. Setelah periode retensi berakhir, informasi akan dihapus atau di anonimkan.
+            </p>
+
+            <h2>9. Perubahan Kebijakan Privasi</h2>
+            <p>
+                Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu untuk mencerminkan perubahan dalam praktik bisnis kami, perubahan hukum, atau alasan lainnya.
+            </p>
+            <p>
+                Setiap perubahan akan diinformasikan melalui:
+            </p>
+            <ul>
+                <li>Pemberitahuan di website kami</li>
+                <li>Email ke pengguna terdaftar</li>
+                <li>Pembaruan tanggal "Terakhir Diperbarui"</li>
+            </ul>
+
+            <h2>10. Kontak Kami</h2>
+            <p>
+                Jika Anda memiliki pertanyaan, komentar, atau permintaan terkait Kebijakan Privasi ini atau penggunaan informasi pribadi Anda, silakan hubungi kami:
+            </p>
+            <ul>
+                <li><strong>Email:</strong> cvsalamjava@gmail.com</li>
+                <li><strong>Telepon:</strong> 082382466325</li>
+                <li><strong>Alamat:</strong> Jl. Pemuda Gg. Balong No.31, Kel. Ngrowo, Kec. Bojonegoro, Kab. Bojonegoro, Jawa Timur</li>
+            </ul>
+
+            <div class="highlight-box">
+                <strong>CV SALAM JAVA</strong><br>
+                Advertising Agency & Event Organizer<br>
+                NIB: 9120105612915
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 <span class="company-name">CV SALAM JAVA</span>. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
